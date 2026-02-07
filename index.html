@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Valentine Special ❤️</title>
+<style>
+body {
+    background: pink;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 100px;
+}
+
+h1 {
+    color: red;
+    font-size: 40px;
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 20px;
+    background: red;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    margin: 10px;
+}
+
+button:hover {
+    background: darkred;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Will you be my Valentine, Fareed? ❤️</h1>
+
+<button onclick="yesClicked()">YES</button>
+<button onmouseover="noMove()">NO</button>
+
+<h2 id="message"></h2>
+
+<script>
+function yesClicked() {
+    document.getElementById("message").innerHTML =
+    "I love you forever, Fareed 💖 Happy Valentine’s Day!";
+}
+
+function noMove() {
+    let x = Math.random() * window.innerWidth;
+    let y = Math.random() * window.innerHeight;
+    event.target.style.position = "absolute";
+    event.target.style.left = x + "px";
+    event.target.style.top = y + "px";
+}
+</script>
+
+</body>
+</html>
